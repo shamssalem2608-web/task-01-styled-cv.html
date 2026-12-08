@@ -1,0 +1,213 @@
+  
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shams Salem - CV</title>
+
+    <style>
+
+        /* TODO 1: Page and Font Styling */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a;
+            color: #f1f5f9;
+            line-height: 1.6;
+        }
+
+        /* TODO 2: Header with Gradient Background */
+        .cv-header {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            padding: 30px;
+            text-align: center;
+            border-radius: 15px;
+        }
+
+        /* TODO 3: Skills as Colored Badges */
+        .skills-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills-list li {
+            display: inline-block;
+            background: #4caf50;
+            padding: 5px 15px;
+            margin: 5px;
+            border-radius: 20px;
+        }
+
+        /* TODO 4: Styled Education Table */
+        .education-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .education-table th,
+        .education-table td {
+            border: 1px solid #4caf50;
+            padding: 12px;
+        }
+
+        .education-table tbody tr:nth-child(even) {
+            background-color: #263449;
+        }
+
+        /* TODO 5: Link Styling */
+        a {
+            color: #4caf50;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #81c784;
+            text-shadow: 0 0 8px #4caf50;
+        }
+
+        /* TODO 6: Container Shadow */
+        .cv-container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: #172033;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+        }
+
+        /* TODO 7: Circular Profile Image */
+        .profile-image {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 3px solid #4caf50;
+            box-shadow: 0 0 15px rgba(76, 175, 80, 0.5);
+            object-fit: cover;
+        }
+
+        .profile {
+            text-align: center;
+            margin: 25px;
+        }
+
+        .section-title {
+            color: #4caf50;
+            border-bottom: 2px solid #4caf50;
+            padding-bottom: 8px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="cv-container">
+
+        <header class="cv-header">
+
+            <h1>Shams Salem</h1>
+
+            <h2>Management Information Systems Student</h2>
+
+            <p>
+                I am a third-year Management Information Systems
+                student at Al-Aqsa University. I am interested
+                in digital design, web development, and technology.
+            </p>
+
+        </header>
+
+        <figure class="profile">
+
+            <img src="images.jpeg"
+                 alt="Shams Salem"
+                 class="profile-image">
+
+            <figcaption>Shams Salem</figcaption>
+
+        </figure>
+
+        <section>
+
+            <h2 class="section-title">Skills</h2>
+
+            <ul class="skills-list">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Digital Design</li>
+                <li>Advertisement Design</li>
+                <li>Communication Skills</li>
+                <li>Teamwork</li>
+            </ul>
+
+        </section>
+
+        <section>
+
+            <h2 class="section-title">Education</h2>
+
+            <table class="education-table">
+
+                <thead>
+                    <tr>
+                        <th>Year</th>
+                        <th>Institution</th>
+                        <th>Degree</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>2023 - Present</td>
+                        <td>Al-Aqsa University</td>
+                        <td>Management Information Systems</td>
+                        <td>In Progress</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <section>
+
+            <h2 class="section-title">Projects</h2>
+
+            <ul>
+                <li>Personal CV Website using HTML.</li>
+                <li>Web Design Projects.</li>
+                <li>Digital Advertisement Design.</li>
+            </ul>
+
+        </section>
+
+        <section>
+
+            <h2 class="section-title">Contact</h2>
+
+            <p>
+                Email:
+                <a href="mailto:shamssalem2608@gmail.com">
+                    Contact Me
+                </a>
+            </p>
+
+            <p>
+                GitHub:
+                <a href="https://github.com/shamssalem2608-web"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    My GitHub
+                </a>
+            </p>
+
+        </section>
+
+    </div>
+
+</body>
+</html>
+```
